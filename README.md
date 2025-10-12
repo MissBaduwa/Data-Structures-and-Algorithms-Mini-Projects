@@ -1,14 +1,14 @@
-# 📚 Data Sructures and Algorithms Mini Projects 🎉
+# 📚 Data Structures and Algorithms Mini Projects 🎉
 
-Welcome to my **Data Sructures and Algorithms Mini Projects** repository! 🎉  
+Welcome to my **Data Structures and Algorithms Mini Projects** repository! 🎉  
 
-This repo is part of my **AI Engineer Roadmap Week 2**, where I focused on **revising and strengthening my Data Sructures and Algorithms fundamentals**. Here, I built **three practical projects** that helped me practice linked lists, hash tables merge sort, bubble sort, quick sort, queues, stack, recursion, tree, and Big O notation — all while making something tangible and useful! 🚀
+This repo is part of my **AI Engineer Roadmap Week 2**, where I focused on **revising and strengthening my Data Structures and Algorithms fundamentals**. Here, I built **three practical projects** that helped me practice linked lists, hash table merge sort, bubble sort, quick sort, queues, stack, recursion, tree, and Big O notation — all while making something tangible and useful! 🚀
 
 ---
 
 ## 🌟 Project 1: Sorting Algorithm Visualizer 🌀 
 
-**Goal:** Visualize how different **sorting algorithms** work through animated bar charts and show number of steps to complete each sorting.
+**Goal:** Visualize how different **sorting algorithms** work through animated bar charts and show the number of steps to complete each sorting.
 
 **Concepts Implemented:**  
 - Algorithms: Bubble Sort, Quick Sort, Merge Sort
